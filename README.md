@@ -60,6 +60,7 @@ Use these commands to install the package and its dependencies.
 Replace the version number with the latest release version.
 
     sudo apt-get update
+    sudo apt-get install -y libmad0 libid3tag0 libsndfile1 libgd-dev libboost-filesystem-dev libboost-program-options-dev libboost-regex-dev
     sudo dpkg -i audiowaveform-1.10.2-1-13.amd64.deb
     sudo apt-get -f install -y
 
